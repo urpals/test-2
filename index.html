@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh Website Responsive</title>
+  <style>
+    /* Reset sederhana */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #2563eb;
+      color: white;
+      padding: 10px 20px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Konten utama */
+    .container {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .content {
+      flex: 3;
+      background: #f3f4f6;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: #e5e7eb;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    /* Media query: jika layar kecil */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column; /* Sidebar pindah ke bawah */
+      }
+      .nav-links {
+        display: none; /* Link disembunyikan */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">MyWebsite</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Konten -->
+  <div class="container">
+    <div class="content">
+      <h2>Artikel</h2>
+      <p>
+        Ini adalah contoh teks konten utama. Di layar besar, konten tampil di
+        samping sidebar. Di layar HP, konten dan sidebar akan bertumpuk agar lebih mudah dibaca.
+      </p>
+    </div>
+    <div class="sidebar">
+      <h3>Sidebar</h3>
+      <p>Ini sidebar, biasanya untuk menu tambahan atau iklan.</p>
+    </div>
+  </div>
+
+</body>
+</html>
